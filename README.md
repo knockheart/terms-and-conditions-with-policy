@@ -9,6 +9,8 @@ Explore apps and projects published by KnockHeart. The root homepage provides a 
   - [Privacy Policy](./gate-ga/privacy-policy.html)
   - [Terms and Conditions](./gate-ga/terms-and-conditions.html)
   - [Gate-GA project notes](./gate-ga/README.md)
+- **[Python Learning Box](./python-learning-box/index.html)** — Python learning app information.
+  - [Python Learning Box Privacy Policy](./python-learning-box/policy.html)
 
 ## Published website
 
@@ -18,6 +20,8 @@ When GitHub Pages is enabled and the deployment workflow succeeds, use:
 - [Gate-GA](https://knockheart.github.io/terms-and-conditions-with-policy/gate-ga/)
 - [Gate-GA Privacy Policy](https://knockheart.github.io/terms-and-conditions-with-policy/gate-ga/privacy-policy.html)
 - [Gate-GA Terms and Conditions](https://knockheart.github.io/terms-and-conditions-with-policy/gate-ga/terms-and-conditions.html)
+- [Python Learning Box](https://knockheart.github.io/terms-and-conditions-with-policy/python-learning-box/)
+- [Python Learning Box Privacy Policy](https://knockheart.github.io/terms-and-conditions-with-policy/python-learning-box/policy.html)
 
 > If the published links are not available yet, enable **Settings → Pages → Build and deployment → GitHub Actions** in this repository, then run the **Deploy Gate-GA Pages** workflow.
 
