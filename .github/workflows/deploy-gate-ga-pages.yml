@@ -1,10 +1,11 @@
-name: Deploy Gate-GA website
+name: Deploy KnockHeart project website
 
 on:
   push:
     branches:
       - main
     paths:
+      - "index.html"
       - "gate-ga/**"
       - ".github/workflows/deploy-gate-ga-pages.yml"
   workflow_dispatch:
@@ -29,10 +30,10 @@ jobs:
         uses: actions/checkout@v4
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
-      - name: Upload Gate-GA website
+      - name: Upload website
         uses: actions/upload-pages-artifact@v3
         with:
-          path: gate-ga
+          path: .
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
