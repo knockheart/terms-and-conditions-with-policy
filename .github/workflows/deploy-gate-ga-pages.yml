@@ -7,6 +7,7 @@ on:
     paths:
       - "index.html"
       - "gate-ga/**"
+      - "python-learning-box/**"
       - ".github/workflows/deploy-gate-ga-pages.yml"
   workflow_dispatch:
 
