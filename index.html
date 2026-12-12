@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explore apps and projects from KnockHeart.">
+  <meta name="theme-color" content="#0b1020">
+  <title>KnockHeart — Projects</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b1020;--panel:#121b30;--line:#293650;--text:#f1f4ff;--muted:#aab6cf;--accent:#9aa9ff}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 12% 0%,#1b2b52 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+    .wrap{width:min(1100px,calc(100% - 40px));margin:auto}.top{padding:28px 0}.brand{font-weight:800;letter-spacing:.04em;color:var(--text);text-decoration:none}
+    .hero{padding:70px 0 42px;max-width:760px}.eyebrow{color:var(--accent);font-size:.76rem;font-weight:750;letter-spacing:.18em;text-transform:uppercase}
+    h1{font-size:clamp(2.8rem,7vw,5rem);line-height:1.03;letter-spacing:-.06em;margin:15px 0 18px}.intro{color:var(--muted);font-size:1.1rem;max-width:650px}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:34px 0 18px}.section-head h2{font-size:1.45rem;margin:0;letter-spacing:-.03em}.section-head p{margin:0;color:var(--muted);font-size:.9rem}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:18px;padding-bottom:76px}
+    .card{position:relative;display:flex;flex-direction:column;min-height:260px;padding:25px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,#182440,#11192b);color:inherit;text-decoration:none;transition:transform .18s ease,border-color .18s ease,background .18s ease}
+    a.card:hover{transform:translateY(-4px);border-color:#788bdf;background:linear-gradient(145deg,#202f53,#131d33);text-decoration:none}
+    .icon{display:grid;place-items:center;width:54px;height:54px;border-radius:16px;background:#27365d;font-size:1.6rem;margin-bottom:22px}
+    .card h3{font-size:1.35rem;margin:0 0 8px;letter-spacing:-.025em}.card p{color:var(--muted);margin:0 0 24px}
+    .card-foot{display:flex;justify-content:space-between;align-items:center;margin-top:auto;font-weight:700;color:#c8d0ff}.arrow{font-size:1.2rem}
+    .tag{display:inline-flex;align-self:flex-start;padding:4px 9px;border:1px solid #43537b;border-radius:999px;color:#c7d0ff;font-size:.72rem;font-weight:700;margin-bottom:12px}
+    .soon{border-style:dashed;background:rgba(18,27,48,.48)}.soon .icon{background:#202a3d;color:#9aa6bc}.soon .card-foot{color:#9aa6bc}
+    footer{border-top:1px solid var(--line);padding:22px 0 34px;color:var(--muted);font-size:.88rem}
+    @media(max-width:600px){.hero{padding:48px 0 28px}.section-head{align-items:flex-start;flex-direction:column}.card{min-height:230px}}
+    @media(prefers-reduced-motion:reduce){.card{transition:none}a.card:hover{transform:none}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top"><a class="brand" href="./">KNOCKHEART</a></header>
+    <main>
+      <section class="hero">
+        <div class="eyebrow">Independent apps &amp; projects</div>
+        <h1>Explore what we're building.</h1>
+        <p class="intro">A home for KnockHeart apps and projects. Choose a project below to learn more, find useful resources, and access its official information.</p>
+      </section>
+      <section aria-labelledby="projects-title">
+        <div class="section-head"><h2 id="projects-title">Our projects</h2><p>More projects will be added here.</p></div>
+        <div class="grid">
+          <a class="card" href="./gate-ga/">
+            <span class="icon" aria-hidden="true">🎯</span>
+            <span class="tag">Android · Education</span>
+            <h3>Gate-GA</h3>
+            <p>An offline-first General Aptitude practice and test-series companion for focused GATE preparation.</p>
+            <span class="card-foot"><span>Explore Gate-GA</span><span class="arrow" aria-hidden="true">↗</span></span>
+          </a>
+          <article class="card soon" aria-label="More projects coming soon">
+            <span class="icon" aria-hidden="true">✦</span>
+            <span class="tag">Coming soon</span>
+            <h3>More from KnockHeart</h3>
+            <p>New apps and projects will appear here as they become available.</p>
+            <span class="card-foot"><span>Stay tuned</span><span class="arrow" aria-hidden="true">＋</span></span>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer>© 2026 KnockHeart. Built with care.</footer>
+  </div>
+</body>
+</html>
