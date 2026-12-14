@@ -30,20 +30,23 @@
     <main>
       <div class="eyebrow">Python Learning Box · Legal</div>
       <h1>Privacy Policy</h1>
-      <p class="updated">Effective date: 12 December 2026</p>
+      <p class="updated">Effective date: 14 December 2026 · App version reviewed: 1.4.1</p>
 
-      <p class="intro">This Privacy Policy explains how the Python Learning Box mobile application ("Python Learning Box", "the app", "we", or "our"), published under the KnockHeart name, handles information when you use it. It is based on the app source and configuration reviewed for this publication. Actual data practices can also depend on the release build, platform, advertising configuration, and third-party SDK versions.</p>
+      <p class="intro">This Privacy Policy explains how the Python Learning Box mobile application ("Python Learning Box", "the app", "we", or "our"), published under the KnockHeart name, handles information when you use it. It is based on the app source and configuration reviewed for Python Learning Box version 1.4.1. Actual data practices can also depend on the production release build, platform, advertising configuration, and third-party SDK versions.</p>
 
       <h2>1. Summary</h2>
       <ul>
         <li>The reviewed app does not provide an account registration or sign-in flow.</li>
-        <li>Course completion progress is stored locally on your device.</li>
+        <li>Course completion progress, your selected White/Light or Dark appearance, and learning-position details used for reminders are stored locally on your device.</li>
+        <li>Optional daily learning reminders are scheduled locally on your device for 9:00 AM and 7:00 PM, if you grant notification permission.</li>
         <li>The app integrates Google Mobile Ads and Google's User Messaging Platform (UMP) for advertising and consent management.</li>
         <li>Ad requests in the reviewed app code request non-personalized ads. This does not mean that advertising SDKs collect no information.</li>
       </ul>
 
       <h2>2. Information stored on your device</h2>
       <p>The app uses local device storage (AsyncStorage) to retain course information and completion progress. The reviewed implementation stores the course module data together with completion indicators, including whether theory and practical sections have been completed. This information supports course navigation and progress features.</p>
+      <p>The app also stores your selected appearance (White/Light or Dark) locally so it can remember your preference. This setting is not used to create an account or identify you. The app stores the last learning module and section locally to prepare relevant reminder text. These values remain in app storage.
+      </p>
       <p>The reviewed app flow does not ask you to create an account and does not show a sign-in process. The reviewed course-progress implementation does not send that progress to a KnockHeart-operated account or cloud-sync service. If a future version adds accounts, synchronization, or other network features, this policy must be updated.</p>
 
       <h2>3. Advertising and third-party SDKs</h2>
@@ -52,29 +55,33 @@
       <p>Depending on the SDK version, your region, consent choices, and the live advertising configuration, Google and relevant advertising or mediation providers may process information such as IP address, device or advertising identifiers, app and ad interactions, diagnostics, approximate location inferred from network information, and ad delivery or measurement data. The precise categories, purposes, retention periods, and recipients are determined by the SDKs and the publisher's active configuration. Review Google's current disclosures and the consent choices presented in the app.</p>
       <p>The reviewed Android Gradle configuration includes a Facebook Audience Network mediation adapter. The presence of an adapter in the build does not by itself establish that the corresponding network is enabled or serving ads. The publisher must verify the live AdMob mediation setup. If Facebook or another mediation partner is enabled, that partner may process information under its own privacy terms and applicable consent settings.</p>
 
-      <h2>4. Internet and network access</h2>
+      <h2>4. Local notifications and notification permission</h2>
+      <p>The app can request Android notification permission so it may schedule optional daily learning reminders. If permission is granted, the app schedules local notifications on your device for 9:00 AM and 7:00 PM. Reminder text may include the last learning module and section you were viewing, using learning-position and course-progress information stored locally by the app. If no unfinished learning target is available, the reminder may instead show a general encouraging message.</p>
+      <p>These reminders are scheduled locally by the app using the device notification system; the reviewed implementation does not use a remote push-notification service to deliver them. You can manage or disable notifications through your Android device settings. Clearing app storage or uninstalling the app removes app-stored reminder preferences and learning-position data; Android may retain already delivered notifications until they are dismissed.</p>
+
+      <h2>5. Internet and network access</h2>
       <p>The reviewed Android manifest declares Internet and network-state permissions. These permissions support network-dependent services such as advertising and consent management. They do not mean that the app's locally stored course progress is routinely uploaded to a KnockHeart-operated server.</p>
 
-      <h2>5. Consent and privacy choices</h2>
+      <h2>6. Consent and privacy choices</h2>
       <p>Google's UMP is used to obtain updated consent information and, where required, present a consent form. If Google makes privacy options available for the app, a privacy-options control is shown in the app. The choices and controls available to you may depend on your location and applicable requirements. You can also review or change advertising preferences through the consent or privacy controls presented by Google, where available.</p>
       <p>Uninstalling the app or clearing its app storage removes locally stored course progress from the app's local storage. Changes to advertising consent do not necessarily delete information already processed by an advertising provider. For provider-side privacy requests, use the privacy tools and contact routes made available by that provider.</p>
 
-      <h2>6. Data retention and deletion</h2>
+      <h2>7. Data retention and deletion</h2>
       <p>Course completion progress remains in the app's local storage until it is cleared or the app is uninstalled, subject to platform behavior. The reviewed Android manifest disables Android app backup. Backup and restoration behavior on other platforms or in future builds may differ. The app publisher does not have a user account system in the reviewed app flow through which course progress can be retrieved or deleted remotely.</p>
 
-      <h2>7. Children's privacy and audience</h2>
+      <h2>8. Children's privacy and audience</h2>
       <p>Python Learning Box is an educational learning application. The reviewed app flow does not ask users to submit a name, date of birth, or account profile to use its course features. The app's intended age group and store audience settings must be checked separately by the publisher. If the app is directed to children or is made available to children under applicable laws, additional privacy, consent, and advertising requirements may apply and the app's advertising configuration must be reviewed accordingly.</p>
 
-      <h2>8. Security</h2>
+      <h2>9. Security</h2>
       <p>The app is designed to keep course progress in local app storage and to limit the app's own handling of that information. No method of electronic storage or transmission is completely secure. Keep your device operating system updated and use appropriate device security controls. Third-party providers are responsible for the security practices applicable to their own services.</p>
 
-      <h2>9. Third-party services and policies</h2>
+      <h2>10. Third-party services and policies</h2>
       <p>Advertising and consent services are provided by third parties and are governed by their own terms and privacy disclosures. Their practices may change independently of the app. Review the information and links presented in the consent flow and the relevant provider policies before making your choices.</p>
 
-      <h2>10. Changes to this Privacy Policy</h2>
+      <h2>11. Changes to this Privacy Policy</h2>
       <p>This policy may be updated when the app, its SDKs, advertising partners, or applicable requirements change. The effective date at the top of this page will be revised when a new version is published. Please review this page periodically.</p>
 
-      <h2>11. Contact</h2>
+      <h2>12. Contact</h2>
       <p>For questions or privacy requests relating to Python Learning Box, contact the publisher using the developer contact details shown on the app's official store listing. Please do not post personal information, device identifiers, or private data in public issue trackers.</p>
 
       <p class="notice"><strong>Publisher release note:</strong> This policy must be checked against the exact production release and live AdMob mediation configuration before publication. In particular, verify active mediation partners, SDK data disclosures, the app's target-audience settings, and the applicable Google Play Data safety answers. Non-personalized ad requests alone do not establish that no data is collected or shared.</p>
